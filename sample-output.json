@@ -1,0 +1,190 @@
+[
+  {
+    "type": "search_result",
+    "productId": "601101790349160",
+    "productUrl": "https://www.temu.com/uk/foldable-led-desk-lamp-with-eye-protection--supply-battery-usb-adjustable-brightness-white-suitable-for-students-dorm-and-bedside-reading-desk-lamp-reading-lamp-bedside-lighting--minimalist-style-plastic-construction-polished--lamp-touch-control-lamp--office-lighting-g-601101790349160.html",
+    "title": "Foldable LED desk lamp with eye protection, dual power supply (battery/USB), adjustable brightness, white, suitable for students, dorm and bedside reading; desk lamp, Reading Lamp, Bedside Lighting, Modern Lamp, Minimalist Style, Plastic Construction, Polished Finish, Lamp, Touch Control Lamp, Home Study, Office Lighting",
+    "price": 4.3,
+    "originalPrice": 5.32,
+    "discountPercentage": 19,
+    "currency": "GBP",
+    "imageUrl": "https://img.kwcdn.com/product/fancy/8f88d23e-ec12-4554-a072-04e488c93c62.jpg",
+    "videoUrl": null,
+    "rating": 4.8,
+    "reviewCount": 586,
+    "sold": 9900,
+    "soldText": "9.9K+ sold",
+    "sellerId": "634418223956192",
+    "isAd": true,
+    "searchQuery": "desk lamp",
+    "sort": "relevance",
+    "position": 1,
+    "store": "UK",
+    "status": "ok",
+    "scrapedAt": "2026-12-28T20:15:56.865Z"
+  },
+  {
+    "type": "product",
+    "productId": "606214364703674",
+    "productUrl": "https://www.temu.com/uk/goods.html?goods_id=606214364703674",
+    "title": "Winter Plush Knitted Hat, Unisex Thick Warm Cold-Proof Knitted Cap - Simple and Versatile, the Perfect Winter Gift - Available in 5 Colors, Outdoor Styling, Versatile Clothing Accessory, Trendy Outfits, Valentine's Day Gifts Clothing Accessory",
+    "currency": "GBP",
+    "price": 2.21,
+    "priceMax": 2.57,
+    "originalPrice": 4.36,
+    "discountPercentage": 49,
+    "rating": 4.8,
+    "reviewCount": 5480,
+    "sold": 82000,
+    "soldText": "82K+ sold",
+    "available": true,
+    "totalStock": 1755,
+    "imageUrl": "https://img.kwcdn.com/product/open/b6fa051c06454d0a8470e5f2d74ed36e-goods.jpeg",
+    "images": [
+      "https://img.kwcdn.com/product/open/b6fa051c06454d0a8470e5f2d74ed36e-goods.jpeg",
+      "https://img.kwcdn.com/product/open/ae38b9407ff14b4ca6c8cd3fd794488a-goods.jpeg",
+      "https://img.kwcdn.com/product/open/b76efcc38f2a4131b190d23dd984ee75-goods.jpeg",
+      "https://img.kwcdn.com/product/open/076104c0a2014fd5afb757f3853c698c-goods.jpeg",
+      "https://img.kwcdn.com/product/open/0952b10182c543b19cfab19e530c9628-goods.jpeg",
+      "https://img.kwcdn.com/product/open/35f7b46865da480a988700ebdfd11203-goods.jpeg",
+      "https://img.kwcdn.com/product/open/80adc8be09864e8da10c95d5176d0d0d-goods.jpeg",
+      "https://img.kwcdn.com/product/open/93b04529291b4e608abad331ee4eff58-goods.jpeg",
+      "https://img.kwcdn.com/product/open/7ce5d24338844ed881388914c6816f4f-goods.jpeg"
+    ],
+    "categoryId": "1626",
+    "categoryPath": [
+      "Sports & Outdoors",
+      "Sports & Outdoor Accessories"
+    ],
+    "attributes": [
+      {
+        "name": "Composition",
+        "value": "80% Polyester, 20% Acrylic"
+      },
+      {
+        "name": "Material",
+        "value": "Polyester"
+      },
+      {
+        "name": "Operation Instruction",
+        "value": "Hand wash only"
+      },
+      {
+        "name": "Special Features",
+        "value": "Breathable"
+      },
+      {
+        "name": "Brand",
+        "value": "TECEY"
+      },
+      {
+        "name": "Weaving Method",
+        "value": "Knit Fabric"
+      },
+      {
+        "name": "Holiday",
+        "value": "Valentine's Day, St. Patrick's Day, New Year's Day"
+      },
+      {
+        "name": "Season",
+        "value": "Fall, Summer"
+      },
+      {
+        "name": "Power Supply",
+        "value": "Use Without Electricity"
+      },
+      {
+        "name": "Style",
+        "value": "Casual"
+      },
+      {
+        "name": "Item ID",
+        "value": "G7M6555KK4"
+      },
+      {
+        "name": "Origin",
+        "value": "Zhejiang, China"
+      }
+    ],
+    "description": [],
+    "variants": [
+      {
+        "skuId": "90023386995937",
+        "options": [
+          {
+            "name": "Color",
+            "value": "Blue"
+          }
+        ],
+        "price": 2.21,
+        "originalPrice": 4.36,
+        "stock": 572,
+        "sold": 21881,
+        "maxPerOrder": 99,
+        "imageUrl": "https://img.kwcdn.com/product/open/b76efcc38f2a4131b190d23dd984ee75-goods.jpeg",
+        "available": true
+      },
+      {
+        "skuId": "90023386987745",
+        "options": [
+          {
+            "name": "Color",
+            "value": "Black"
+          }
+        ],
+        "price": 2.57,
+        "originalPrice": 5.06,
+        "stock": 557,
+        "sold": 38865,
+        "maxPerOrder": 99,
+        "imageUrl": "https://img.kwcdn.com/product/open/0952b10182c543b19cfab19e530c9628-goods.jpeg",
+        "available": true
+      },
+      {
+        "skuId": "90023387004129",
+        "options": [
+          {
+            "name": "Color",
+            "value": "Khaki"
+          }
+        ],
+        "price": 2.42,
+        "originalPrice": 5.01,
+        "stock": 626,
+        "sold": 8009,
+        "maxPerOrder": 99,
+        "imageUrl": "https://img.kwcdn.com/product/open/80adc8be09864e8da10c95d5176d0d0d-goods.jpeg",
+        "available": true
+      }
+    ],
+    "shippingNote": "Free shipping",
+    "localWarehouse": false,
+    "shipping": [
+      {
+        "name": "Standard",
+        "delivery": "Fastest delivery in 7 days",
+        "deliveryDates": "Jan 4-12",
+        "cost": "FREE"
+      },
+      {
+        "name": "Express",
+        "delivery": "Fastest delivery in 7 days",
+        "deliveryDates": "Jan 4-11",
+        "cost": "£9.00"
+      }
+    ],
+    "returns": "Extended free holiday returns until Jan 31 or within 90 days of purchase",
+    "seller": {
+      "id": "634418228262152",
+      "name": "Hat Style A",
+      "rating": 4.7,
+      "itemCount": 32,
+      "reviewCount": 10513,
+      "sold": "250K+ sold",
+      "url": "https://www.temu.com/mall.html?mall_id=634418228262152"
+    },
+    "store": "UK",
+    "status": "ok",
+    "scrapedAt": "2026-12-28T20:18:56.154Z"
+  }
+]

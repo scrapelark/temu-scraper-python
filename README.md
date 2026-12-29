@@ -124,7 +124,8 @@ Got 120 search results and 0 products with full details.
 What do your products cost today, how many are left, and what changed since the last run? Each run reads the products
 in `PRODUCTS` (links or product IDs) and adds one line per variant to `prices.csv`: time, variant, price, crossed-out
 price, stock and sold count. From the second run on it prints what changed: a new price, a new stock number, a
-variant that sold out. $0.0075 per product a run, so 2 products every day are about $0.45 a month.
+variant that sold out, is new or is gone from the page. $0.0075 per product a run, so 2 products every day are about
+$0.45 a month.
 
 A real run (29 December 2026):
 

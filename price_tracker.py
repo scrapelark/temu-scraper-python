@@ -22,18 +22,25 @@ COLUMNS = [
 ]
 
 
-def last_run():
-    """The lines of the newest run in prices.csv, by (productId, skuId)."""
+def last_lines():
+    """The last known lines of each product in prices.csv, by (productId, skuId).
+
+    Taken per product, not from the newest run: a run in which Temu gave no answer for a product has no lines for it.
+    """
     path = HERE / "prices.csv"
     if not path.exists():
         return {}
     with open(path, newline="", encoding="utf-8-sig") as file:
         lines = list(csv.DictReader(file))
-    newest = max((line["checkedAt"] for line in lines), default=None)
-    return {(line["productId"], line["skuId"]): line for line in lines if line["checkedAt"] == newest}
+    newest = {}
+    for line in lines:
+        newest[line["productId"]] = max(line["checkedAt"], newest.get(line["productId"], ""))
+    return {
+        (line["productId"], line["skuId"]): line for line in lines if line["checkedAt"] == newest[line["productId"]]
+    }
 
 
-before = last_run()
+before = last_lines()
 _, products = run_temu({"productUrls": PRODUCTS, "maxItems": len(PRODUCTS)})
 
 now = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -81,6 +88,13 @@ if before:
             changes += 1
         if old["available"] == "True" and line["available"] is False:
             print(f"  sold out: {name}")
+            changes += 1
+    # Variants the page no longer shows. Only for products that came back in this run.
+    answered = {line["productId"] for line in lines}
+    shown = {(line["productId"], line["skuId"]) for line in lines}
+    for key, old in before.items():
+        if key[0] in answered and key not in shown:
+            print(f"  gone: {old['title'][:30]} ({old['variant']})")
             changes += 1
     if changes == 0:
         print("  nothing changed")
